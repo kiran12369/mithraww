@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="Mithraww — your friend against tourist scams in India. Geofence scam alerts and maximum fair fares in Goa and Pondicherry. ₹99 for 15 days.">
+<meta name="description" content="Mithraww — your friend against tourist scams in India. Made for all of India, now operating in Goa and Pondicherry and expanding across India soon. ₹99 for 15 days.">
 <link rel="icon" href="data:,">
 <title>Mithraww — Your friend against tourist scams in India</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -154,6 +154,16 @@ nav.mainnav{position:sticky;top:0;z-index:50;background:rgba(5,39,48,.94);backdr
 .price-teaser .big span{font-size:1rem;font-family:Manrope,sans-serif;font-weight:800;color:#cfe2e4}
 .price-teaser .side{display:grid;gap:16px;justify-items:start}
 @media(min-width:820px){.price-teaser .side{justify-items:end;text-align:right}}
+
+/* India-wide coverage band */
+.coverage-band{background:linear-gradient(140deg,var(--navy),var(--teal2));color:#fff;border-radius:26px;padding:36px}
+.coverage-band .eyebrow{color:var(--amber)}
+.coverage-band h2{max-width:720px}
+.coverage-band p{color:#cfe2e4;max-width:720px;font-size:1.05rem}
+.coverage-pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.coverage-pills span{font-weight:800;padding:10px 16px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28)}
+.coverage-pills .now{background:var(--amber);color:#231600;border-color:var(--amber)}
+.coverage-pills .soon{border-style:dashed;color:#d9e9eb}
 
 /* Steps / journey */
 .steps{display:grid;gap:16px;margin-top:36px}
@@ -385,9 +395,9 @@ footer{background:#03181e;color:#a9c2c8;padding:48px 0 calc(44px + max(env(safe-
   <header class="hero">
     <div class="wrap hero-grid">
       <div>
-        <p class="eyebrow">Goa · Pondicherry · Launching soon</p>
+        <p class="eyebrow">Made for all of India · Now in Goa &amp; Pondicherry</p>
         <h1 tabindex="-1">Your friend against <em>tourist scams</em> in India.</h1>
-        <p class="hero-sub">Mithraww watches where you are and warns you <strong>before</strong> you pay — the maximum fair fare at the auto stand, and a clear alert when you walk into a known scam zone.</p>
+        <p class="hero-sub">Mithraww is built for tourists across India. In our early stage we are now operating in <strong>Goa and Pondicherry</strong>, expanding across India soon — warning you <strong>before</strong> you pay, with the maximum fair fare at the auto stand and a clear alert when you walk into a known scam zone.</p>
         <div class="hero-ctas">
           <a class="btn btn-amber" href="#/pricing">Join the launch list</a>
           <a class="btn btn-ghost" href="#/how-it-works">See how it works</a>
@@ -396,6 +406,7 @@ footer{background:#03181e;color:#a9c2c8;padding:48px 0 calc(44px + max(env(safe-
           <span>₹99 for 15 days</span>
           <span>Background geofence alerts</span>
           <span>Verified reports &amp; appeals</span>
+          <span>Expanding across India soon</span>
         </div>
       </div>
 
@@ -453,17 +464,32 @@ footer{background:#03181e;color:#a9c2c8;padding:48px 0 calc(44px + max(env(safe-
     </div>
   </section>
 
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="coverage-band">
+        <p class="eyebrow">India-wide, from day one</p>
+        <h2>Made for all of India.<br>Starting where tourists need us first.</h2>
+        <p>Mithraww is designed to protect tourists anywhere in India. Because we are in our early stage, we are currently operating in <strong style="color:#fff">Goa and Pondicherry</strong> — mapping every stand and scam zone properly there first — and we will expand across India soon, city by city, without diluting the protection.</p>
+        <div class="coverage-pills" aria-label="Coverage">
+          <span class="now">✓ Now operating: Goa</span>
+          <span class="now">✓ Now operating: Pondicherry</span>
+          <span class="soon">Expanding across India soon</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="alt">
     <div class="wrap">
       <p class="eyebrow">Explore Mithraww</p>
       <h2>Everything, in its place.</h2>
       <div class="explore">
         <a href="#/scams"><h3>Scams We Cover</h3><p>The six tricks tourists actually fall for — and where each one happens.</p></a>
-        <a href="#/goa"><h3>Goa</h3><p>Airport taxis, scratch-card timeshare, water-sports bait and fake casino passes.</p></a>
-        <a href="#/pondicherry"><h3>Pondicherry</h3><p>White Town’s “no meter, ₹200 fixed” trap for a ₹60–100 ride.</p></a>
+        <a href="#/goa"><h3>Goa — now operating</h3><p>One of our first two cities: airport taxis, scratch-card timeshare, water-sports bait and fake casino passes.</p></a>
+        <a href="#/pondicherry"><h3>Pondicherry — now operating</h3><p>One of our first two cities: White Town’s “no meter, ₹200 fixed” trap for a ₹60–100 ride.</p></a>
         <a href="#/fair-fares"><h3>Fair Fares</h3><p>Official Goa taxi rates and Pondicherry’s fair auto range, side by side with tourist quotes.</p></a>
-        <a href="#/places"><h3>Places to Visit</h3><p>A small guide to good places in both cities, riding along with the protection.</p></a>
-        <a href="#/faq"><h3>FAQ</h3><p>Cities, cost, location permission, appeals and launch timing — answered.</p></a>
+        <a href="#/places"><h3>Places to Visit</h3><p>A small guide to good places in our starting cities, growing as Mithraww expands across India.</p></a>
+        <a href="#/faq"><h3>FAQ</h3><p>India-wide coverage, cost, location permission, appeals and launch timing — answered.</p></a>
       </div>
     </div>
   </section>
@@ -487,8 +513,8 @@ footer{background:#03181e;color:#a9c2c8;padding:48px 0 calc(44px + max(env(safe-
   <section class="cta">
     <div class="wrap">
       <p class="eyebrow" style="color:var(--amber)">Coming soon to Android</p>
-      <h2>Your next trip to Goa or Pondicherry, minus the scams.</h2>
-      <p class="lede">₹99, 15 days, both cities. Be first to know when Mithraww launches.</p>
+      <h2>Your next trip in India, minus the scams.</h2>
+      <p class="lede">Made for all of India — now operating in Goa &amp; Pondicherry, expanding across India soon. ₹99 for 15 days.</p>
       <div class="hero-ctas" style="justify-content:center;margin-bottom:0">
         <a class="btn btn-amber" href="#/pricing">Join the launch list</a>
         <a class="btn btn-ghost" href="#/how-it-works">How it works</a>
@@ -505,7 +531,7 @@ footer{background:#03181e;color:#a9c2c8;padding:48px 0 calc(44px + max(env(safe-
       <p class="crumbs"><a href="#/home">Home</a> · How It Works</p>
       <p class="eyebrow">How it works</p>
       <h1 tabindex="-1">Warned before you pay, <em>not sorry after.</em></h1>
-      <p class="lede">Subscribe, allow location once, and Mithraww quietly watches for the stands and scam zones on your route — then speaks up at the exact spot where the scam usually happens.</p>
+      <p class="lede">Made for tourists across India and now operating in Goa &amp; Pondicherry, Mithraww quietly watches for the stands and scam zones on your route once you subscribe and allow location — then speaks up at the exact spot where the scam usually happens.</p>
     </div>
   </header>
   <section>
@@ -669,9 +695,9 @@ footer{background:#03181e;color:#a9c2c8;padding:48px 0 calc(44px + max(env(safe-
     <div class="shade"></div>
     <div class="cap">
       <div class="wrap">
-        <p class="eyebrow">Launch coverage</p>
+        <p class="eyebrow">Now operating · Expanding across India soon</p>
         <h1 tabindex="-1">Goa, protected.</h1>
-        <p class="lede">Airport and station taxi stands, beach-belt rentals, casino streets and water-sports zones — geofenced across North and South Goa’s tourist routes.</p>
+        <p class="lede">Airport and station taxi stands, beach-belt rentals, casino streets and water-sports zones — geofenced across North and South Goa’s tourist routes. Goa is one of Mithraww’s first two cities as we grow India-wide.</p>
       </div>
     </div>
   </header>
@@ -713,7 +739,7 @@ footer{background:#03181e;color:#a9c2c8;padding:48px 0 calc(44px + max(env(safe-
             <div class="row"><span>Tourist quote</span><b>2–3× more</b></div>
           </div>
           <div class="other">
-            <h3>Also launching in Pondicherry</h3>
+            <h3>Also now operating in Pondicherry</h3>
             <p>White Town’s short auto rides, priced for tourists who don’t know the fair rate — Mithraww tells you before you sit down.</p>
             <a class="btn btn-teal" href="#/pondicherry">Pondicherry →</a>
           </div>
@@ -724,7 +750,7 @@ footer{background:#03181e;color:#a9c2c8;padding:48px 0 calc(44px + max(env(safe-
           </div>
         </aside>
       </div>
-      <p class="more-cities">More Indian cities follow after launch — the same verified-zone system, scaled. We launch where we can map every stand and scam zone ourselves, then grow city by city without diluting the protection.</p>
+      <p class="more-cities">Mithraww is made for all of India. In our early stage we are operating in Goa and Pondicherry first, and expanding across India soon — the same verified-zone system, city by city, without diluting the protection.</p>
       <div class="next-links">
         <span class="lbl">Keep exploring</span>
         <a class="btn btn-teal" href="#/fair-fares">Fair fares</a>
@@ -742,9 +768,9 @@ footer{background:#03181e;color:#a9c2c8;padding:48px 0 calc(44px + max(env(safe-
     <div class="shade"></div>
     <div class="cap">
       <div class="wrap">
-        <p class="eyebrow">Launch coverage</p>
+        <p class="eyebrow">Now operating · Expanding across India soon</p>
         <h1 tabindex="-1">Pondicherry, protected.</h1>
-        <p class="lede">White Town’s pretty streets hide a simple trap: short auto rides priced for tourists who don’t know the fair rate. Mithraww tells you before you sit down.</p>
+        <p class="lede">White Town’s pretty streets hide a simple trap: short auto rides priced for tourists who don’t know the fair rate. Mithraww tells you before you sit down. Pondicherry is one of Mithraww’s first two cities as we grow India-wide.</p>
       </div>
     </div>
   </header>
@@ -778,7 +804,7 @@ footer{background:#03181e;color:#a9c2c8;padding:48px 0 calc(44px + max(env(safe-
             <div class="row"><span>The line</span><b>“No meter, fixed”</b></div>
           </div>
           <div class="other">
-            <h3>Also launching in Goa</h3>
+            <h3>Also now operating in Goa</h3>
             <p>Airport taxis, scratch-card timeshare, water-sports bait and fake casino passes — geofenced across the tourist routes.</p>
             <a class="btn btn-teal" href="#/goa">Goa →</a>
           </div>
@@ -789,7 +815,7 @@ footer{background:#03181e;color:#a9c2c8;padding:48px 0 calc(44px + max(env(safe-
           </div>
         </aside>
       </div>
-      <p class="more-cities">More Indian cities follow after launch — the same verified-zone system, scaled. We launch where we can map every stand and scam zone ourselves, then grow city by city without diluting the protection.</p>
+      <p class="more-cities">Mithraww is made for all of India. In our early stage we are operating in Goa and Pondicherry first, and expanding across India soon — the same verified-zone system, city by city, without diluting the protection.</p>
       <div class="next-links">
         <span class="lbl">Keep exploring</span>
         <a class="btn btn-teal" href="#/fair-fares">Fair fares</a>
@@ -845,7 +871,7 @@ footer{background:#03181e;color:#a9c2c8;padding:48px 0 calc(44px + max(env(safe-
         <article class="step">
           <div class="step-num">1</div>
           <h3>Every stand is mapped</h3>
-          <p>Each auto and taxi stand in Goa and Pondicherry is stored as a coordinate with a radius — a geofence your phone watches at low power.</p>
+          <p>Each auto and taxi stand in our current cities — Goa and Pondicherry, with more of India to follow — is stored as a coordinate with a radius: a geofence your phone watches at low power.</p>
         </article>
         <article class="step">
           <div class="step-num">2</div>
@@ -947,10 +973,11 @@ footer{background:#03181e;color:#a9c2c8;padding:48px 0 calc(44px + max(env(safe-
       <p class="lede">A single airport quote at triple the official fare costs more than Mithraww does for your entire trip.</p>
       <div class="price-grid">
         <div class="price-card">
-          <p class="plan">Trip pass · Goa + Pondicherry</p>
+          <p class="plan">Trip pass · Made for all of India</p>
           <div class="price-big"><b>₹99</b><span>/ 15 days</span></div>
           <p style="color:#4d6570;font-weight:700">One payment. Your whole holiday covered.</p>
           <ul>
+            <li>Now operating in Goa &amp; Pondicherry, expanding across India soon</li>
             <li>Scam-zone alerts in the background, wherever you walk</li>
             <li>Maximum fair fare at mapped auto &amp; taxi stands</li>
             <li>Season-adjusted fare and hotel-rate guidance</li>
@@ -963,12 +990,16 @@ footer{background:#03181e;color:#a9c2c8;padding:48px 0 calc(44px + max(env(safe-
         </div>
         <div class="honest">
           <div>
+            <h3>Built for India, starting in two cities</h3>
+            <p>Mithraww is made to protect tourists across India. In our early stage we are now operating in Goa and Pondicherry, and we will expand across India soon — properly mapping each new city before alerts go live there.</p>
+          </div>
+          <div>
             <h3>Why a hard paywall?</h3>
             <p>Protection that only half-works is worse than none. Subscribers fund the verification team that phones reporters, checks proof and hears appeals — the work that makes every alert trustworthy.</p>
           </div>
           <div>
             <h3>Why 15 days?</h3>
-            <p>It matches a real holiday: arrive, explore both cities, fly home — covered the whole way, with no monthly subscription quietly renewing after you’re back.</p>
+            <p>It matches a real holiday: arrive, explore, fly home — covered the whole way in our operating cities, with no monthly subscription quietly renewing after you’re back.</p>
           </div>
           <div>
             <h3>What about your battery &amp; privacy?</h3>
@@ -982,8 +1013,8 @@ footer{background:#03181e;color:#a9c2c8;padding:48px 0 calc(44px + max(env(safe-
   <section class="cta" id="waitlist">
     <div class="wrap">
       <p class="eyebrow" style="color:var(--amber)">Coming soon to Android</p>
-      <h2>Your next trip to Goa or Pondicherry, minus the scams.</h2>
-      <p class="lede">Leave your email and be first to know when Mithraww launches — ₹99, 15 days, both cities.</p>
+      <h2>Your next trip in India, minus the scams.</h2>
+      <p class="lede">Leave your email and be first to know when Mithraww launches — made for all of India, now operating in Goa &amp; Pondicherry and expanding soon. ₹99 for 15 days.</p>
       <form class="waitlist" id="waitlistForm" novalidate>
         <label for="email" style="position:absolute;left:-9999px">Email address</label>
         <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
@@ -1003,7 +1034,7 @@ footer{background:#03181e;color:#a9c2c8;padding:48px 0 calc(44px + max(env(safe-
       <p class="crumbs"><a href="#/home">Home</a> · Places to Visit</p>
       <p class="eyebrow">A small extra</p>
       <h1 tabindex="-1">Good places, <em>too.</em></h1>
-      <p class="lede">Protection is the job. But since Mithraww already knows the map, a short guide to places worth your time rides along in both cities.</p>
+      <p class="lede">Protection is the job. But since Mithraww already knows the map, a short guide to places worth your time rides along — starting in Goa and Pondicherry, and growing as Mithraww expands across India.</p>
     </div>
   </header>
   <section>
@@ -1077,7 +1108,7 @@ footer{background:#03181e;color:#a9c2c8;padding:48px 0 calc(44px + max(env(safe-
       <p class="crumbs"><a href="#/home">Home</a> · FAQ</p>
       <p class="eyebrow">Questions</p>
       <h1 tabindex="-1">Before <em>you ask.</em></h1>
-      <p class="lede">Cities, cost, location permission, appeals and launch timing — the honest answers.</p>
+      <p class="lede">India-wide coverage, cost, location permission, appeals and launch timing — the honest answers.</p>
     </div>
   </header>
   <section>
@@ -1085,7 +1116,7 @@ footer{background:#03181e;color:#a9c2c8;padding:48px 0 calc(44px + max(env(safe-
       <div class="faq" style="margin-top:0">
         <details>
           <summary>Which cities does Mithraww cover?</summary>
-          <p>Goa and Pondicherry at launch — mapped stand by stand and zone by zone. The system is built to scale across India, and new cities will be added only when their zones are properly verified. See the <a href="#/goa">Goa</a> and <a href="#/pondicherry">Pondicherry</a> pages for what’s covered in each.</p>
+          <p>Mithraww is made for all of India. Because we are in our early stage, we are currently operating in <strong>Goa and Pondicherry</strong> — mapped stand by stand and zone by zone — and we will expand across India soon. New cities will be added only when their zones are properly verified, so the protection stays trustworthy. See the <a href="#/goa">Goa</a> and <a href="#/pondicherry">Pondicherry</a> pages for what’s covered in our first two cities.</p>
         </details>
         <details>
           <summary>How much does it cost, and for how long?</summary>
@@ -1109,7 +1140,7 @@ footer{background:#03181e;color:#a9c2c8;padding:48px 0 calc(44px + max(env(safe-
         </details>
         <details>
           <summary>When can I download it?</summary>
-          <p>Mithraww is coming soon to Android. Join the launch list on the <a href="#/pricing">Pricing</a> page and we’ll tell you the moment it’s live in Goa and Pondicherry.</p>
+          <p>Mithraww is coming soon to Android. Join the launch list on the <a href="#/pricing">Pricing</a> page and we’ll tell you the moment it’s live — starting in Goa and Pondicherry, then expanding across India.</p>
         </details>
       </div>
 
@@ -1131,7 +1162,7 @@ footer{background:#03181e;color:#a9c2c8;padding:48px 0 calc(44px + max(env(safe-
         <svg width="30" height="34" viewBox="0 0 34 38" aria-hidden="true"><path d="M17 1 31 6v12c0 9.5-6 15.5-14 19C9 33.5 3 27.5 3 18V6Z" fill="#ffb020"/><path d="M10 25V13l7 7 7-7v12" fill="none" stroke="#052730" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
         Mithraww
       </a>
-      <p>Your friend against tourist scams in India. Launching in Goa and Pondicherry — ₹99 for 15 days.</p>
+      <p>Your friend against tourist scams in India. Made for all of India — now operating in Goa &amp; Pondicherry, expanding across India soon. ₹99 for 15 days.</p>
     </div>
     <div class="foot-cols">
       <div>
@@ -1144,7 +1175,7 @@ footer{background:#03181e;color:#a9c2c8;padding:48px 0 calc(44px + max(env(safe-
         </ul>
       </div>
       <div>
-        <h3>Cities &amp; fares</h3>
+        <h3>Coverage &amp; fares</h3>
         <ul>
           <li><a href="#/goa" data-nav="goa">Goa</a></li>
           <li><a href="#/pondicherry" data-nav="pondicherry">Pondicherry</a></li>
@@ -1163,7 +1194,7 @@ footer{background:#03181e;color:#a9c2c8;padding:48px 0 calc(44px + max(env(safe-
     </div>
     <div class="foot-base">
       <span>© Mithraww — coming soon to Android.</span>
-      <span>Goa · Pondicherry · More of India to follow</span>
+      <span>Made for all of India · Now in Goa &amp; Pondicherry · Expanding soon</span>
     </div>
   </div>
 </footer>
