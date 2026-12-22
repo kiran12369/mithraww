@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="Mithraww — your friend against tourist scams in India. Made for all of India, now operating in Goa and Pondicherry and expanding across India soon. ₹99 for 15 days.">
+<meta name="description" content="Mithraww — your friend against tourist scams in India. Made for all of India, now operating in Goa and Pondicherry and expanding across India soon. ₹99 for 15 days. Report a verified scam and get up to 5% back, maximum ₹200 per verified report. Login with your mobile number — one device at a time per number.">
 <link rel="icon" href="data:,">
 <title>Mithraww — Your friend against tourist scams in India</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -164,6 +164,20 @@ nav.mainnav{position:sticky;top:0;z-index:50;background:rgba(5,39,48,.94);backdr
 .coverage-pills span{font-weight:800;padding:10px 16px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28)}
 .coverage-pills .now{background:var(--amber);color:#231600;border-color:var(--amber)}
 .coverage-pills .soon{border-style:dashed;color:#d9e9eb}
+
+/* 5% compensation band */
+.reward-band{background:linear-gradient(140deg,var(--navy),var(--teal2));color:#fff;border-radius:26px;padding:36px;
+  display:grid;gap:28px;align-items:center}
+@media(min-width:820px){.reward-band{grid-template-columns:.85fr 1.15fr}}
+.reward-band .eyebrow{color:var(--amber)}
+.reward-band h2{max-width:560px}
+.reward-band p{color:#cfe2e4;font-size:1.05rem;max-width:600px}
+.reward-big{font-family:Sora,sans-serif;font-size:clamp(4.5rem,12vw,7rem);line-height:.95;color:var(--amber)}
+.reward-big span{display:block;font-size:1rem;font-family:Manrope,sans-serif;font-weight:800;color:#cfe2e4;letter-spacing:.02em;margin-top:10px}
+.reward-examples{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.reward-examples span{font-weight:800;padding:10px 16px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28)}
+.reward-examples b{color:var(--amber)}
+.reward-terms{margin-top:18px;font-size:.92rem;color:#a9c8cd}
 
 /* Steps / journey */
 .steps{display:grid;gap:16px;margin-top:36px}
@@ -406,6 +420,8 @@ footer{background:#03181e;color:#a9c2c8;padding:48px 0 calc(44px + max(env(safe-
           <span>₹99 for 15 days</span>
           <span>Background geofence alerts</span>
           <span>Verified reports &amp; appeals</span>
+          <span>Up to 5% back, maximum ₹200* per verified report</span>
+          <span>Mobile OTP login · One device per number</span>
           <span>Expanding across India soon</span>
         </div>
       </div>
@@ -466,6 +482,27 @@ footer{background:#03181e;color:#a9c2c8;padding:48px 0 calc(44px + max(env(safe-
 
   <section style="padding-top:0">
     <div class="wrap">
+      <div class="reward-band">
+        <div>
+          <p class="eyebrow">If a scam still gets through</p>
+          <p class="reward-big">5%*<span>of the proven loss, paid by Mithraww — maximum ₹200 per verified report</span></p>
+        </div>
+        <div>
+          <h2>Report it. We pay back up to 5%, maximum ₹200.*</h2>
+          <p>For every scam reported in the app with proof, once our team verifies it, Mithraww pays you <strong style="color:#fff">up to 5% back, maximum ₹200 per verified report</strong>. You’re not left to carry the whole loss alone — and your verified report protects the next traveller too.</p>
+          <div class="reward-examples" aria-label="Compensation examples">
+            <span>Lost ₹500 → Mithraww pays <b>up to ₹25</b></span>
+            <span>Lost ₹2,000 → Mithraww pays <b>up to ₹100</b></span>
+            <span>Lost ₹10,000 → Mithraww pays <b>₹200 (maximum)</b></span>
+          </div>
+          <p class="reward-terms">*Verified reports with proof only · Up to 5% of the proven loss, maximum ₹200 per verified report · Paid after verification</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
       <div class="coverage-band">
         <p class="eyebrow">India-wide, from day one</p>
         <h2>Made for all of India.<br>Starting where tourists need us first.</h2>
@@ -500,7 +537,7 @@ footer{background:#03181e;color:#a9c2c8;padding:48px 0 calc(44px + max(env(safe-
         <div>
           <p class="eyebrow">Pricing</p>
           <h2>Less than one overcharged taxi ride.</h2>
-          <p>A single airport quote at triple the official fare costs more than Mithraww does for your entire trip.</p>
+          <p>A single airport quote at triple the official fare costs more than Mithraww does for your entire trip. And if a scam still gets through, report it with proof — once verified, Mithraww pays up to 5% back, maximum ₹200 per verified report.</p>
         </div>
         <div class="side">
           <p class="big">₹99 <span>/ 15 days</span></p>
@@ -540,8 +577,8 @@ footer{background:#03181e;color:#a9c2c8;padding:48px 0 calc(44px + max(env(safe-
         <article class="step">
           <div class="step-num">1</div>
           <h3>Subscribe for your trip</h3>
-          <p>One simple plan covers your whole holiday. The app opens only for subscribers, so every alert inside is the real, verified product — no ads, no upsells.</p>
-          <p class="price-note">₹99 · 15 days</p>
+          <p>Log in with your mobile number and OTP, then subscribe — one simple plan covers your whole holiday. Your subscription is tied to your mobile number, and only one device can be logged in at a time with one number: logging in on a new device signs out the previous one. The app opens only for subscribers, so every alert inside is the real, verified product — no ads, no upsells.</p>
+          <p class="price-note">₹99 · 15 days · One device per number</p>
         </article>
         <article class="step">
           <div class="step-num">2</div>
@@ -585,7 +622,8 @@ footer{background:#03181e;color:#a9c2c8;padding:48px 0 calc(44px + max(env(safe-
         <li>
           <span class="j-dot">5</span>
           <h3>Something still goes wrong</h3>
-          <p>Report it in the app with what happened, who was involved, money lost and proof. Verified reports protect the next traveller — and businesses can appeal.</p>
+          <p>Report it in the app with what happened, who was involved, money lost and proof. Once the report is verified, <strong>Mithraww pays you up to 5% back, maximum ₹200 per verified report</strong> — lose ₹2,000 to a scam and the app pays up to ₹100 back; lose ₹10,000 and you get the ₹200 maximum. Verified reports also protect the next traveller, and businesses can appeal.</p>
+          <p class="j-quote"><b>5% back, maximum ₹200*:</b> verified reports with proof only, up to 5% of the proven loss (maximum ₹200 per verified report), paid after verification.</p>
         </li>
       </ol>
 
@@ -593,6 +631,10 @@ footer{background:#03181e;color:#a9c2c8;padding:48px 0 calc(44px + max(env(safe-
         <article class="note-card">
           <h3>🔋 Battery-safe by design</h3>
           <p>Mithraww registers geofences with your phone’s operating system instead of running GPS all day. The phone wakes the app only when you near a zone — low power, all trip long.</p>
+        </article>
+        <article class="note-card">
+          <h3>📱 One number, one device</h3>
+          <p>You must log in with your mobile number (OTP). Only one device can be logged in at a time with one number — if you log in on a new phone, the previous device is signed out automatically. Your ₹99 subscription stays tied to your mobile number, so switching phones never loses your pass.</p>
         </article>
         <article class="note-card">
           <h3>🌤️ Season-aware fares</h3>
@@ -926,7 +968,7 @@ footer{background:#03181e;color:#a9c2c8;padding:48px 0 calc(44px + max(env(safe-
               <span class="ratio">8+ : 1</span>
             </div>
           </div>
-          <p class="verify-note"><b>How verification works:</b> a report needs what happened, how, who was involved, money lost, and proof — a photo, screenshot or bill. Thin reports get a phone call from our support team before they’re marked verified. Appeals go through the same check, and a successful appeal lowers the score.</p>
+          <p class="verify-note"><b>How verification works:</b> a report needs what happened, how, who was involved, money lost, and proof — a photo, screenshot or bill. Thin reports get a phone call from our support team before they’re marked verified. Appeals go through the same check, and a successful appeal lowers the score. And once your report is verified, <b>Mithraww pays you up to 5% back, maximum ₹200 per verified report</b> — lose ₹500, get up to ₹25; lose ₹2,000, get up to ₹100; lose ₹10,000, get the ₹200 maximum.</p>
         </div>
         <div class="calc">
           <h3>Try the risk maths</h3>
@@ -982,11 +1024,13 @@ footer{background:#03181e;color:#a9c2c8;padding:48px 0 calc(44px + max(env(safe-
             <li>Maximum fair fare at mapped auto &amp; taxi stands</li>
             <li>Season-adjusted fare and hotel-rate guidance</li>
             <li>Transparent risk scores for every zone</li>
-            <li>Report a scam and help the next traveller</li>
+            <li>Report a verified scam and Mithraww pays up to 5% back, maximum ₹200 per verified report*</li>
+            <li>Mobile OTP login — one device at a time per number</li>
+            <li>Your verified report helps protect the next traveller</li>
             <li>A small guide to good places to visit</li>
           </ul>
           <a class="btn btn-amber" href="#waitlistForm" data-scrollto="waitlistForm">Join the launch list</a>
-          <p class="price-fine">Paid securely via Razorpay at launch. The app is subscriber-only — you pay before you enter, and everything inside is included.</p>
+          <p class="price-fine">Paid securely via Razorpay at launch. The app is subscriber-only — you pay before you enter, and everything inside is included. Your subscription is tied to your mobile number; only one device can be logged in at a time per number. *5% compensation: verified reports with proof only, maximum ₹200 per verified report, paid after verification.</p>
         </div>
         <div class="honest">
           <div>
@@ -996,6 +1040,10 @@ footer{background:#03181e;color:#a9c2c8;padding:48px 0 calc(44px + max(env(safe-
           <div>
             <h3>Why a hard paywall?</h3>
             <p>Protection that only half-works is worse than none. Subscribers fund the verification team that phones reporters, checks proof and hears appeals — the work that makes every alert trustworthy.</p>
+          </div>
+          <div>
+            <h3>Scammed anyway? We pay up to 5% back, maximum ₹200*</h3>
+            <p>For every scam reported in the app, Mithraww compensates you up to 5% of the proven loss, maximum ₹200 per verified report — lose ₹500 and get up to ₹25, lose ₹2,000 and get up to ₹100, lose ₹10,000 and get the ₹200 maximum. It applies to verified reports with proof only, and is paid after verification, so honest travellers are supported and fake claims don’t drain the fund.</p>
           </div>
           <div>
             <h3>Why 15 days?</h3>
@@ -1120,7 +1168,15 @@ footer{background:#03181e;color:#a9c2c8;padding:48px 0 calc(44px + max(env(safe-
         </details>
         <details>
           <summary>How much does it cost, and for how long?</summary>
-          <p>₹99 for 15 days, paid through Razorpay. It’s a trip pass, not a monthly subscription. The app is subscriber-only: you pay before entering, and all alerts, fares and the places guide are included. Details on the <a href="#/pricing">Pricing</a> page.</p>
+          <p>₹99 for 15 days, paid through Razorpay. It’s a trip pass, not a monthly subscription. The app is subscriber-only: you pay before entering, and all alerts, fares and the places guide are included. Your subscription is tied to your mobile number. Details on the <a href="#/pricing">Pricing</a> page.</p>
+        </details>
+        <details>
+          <summary>How do I log in? Can I use Mithraww on two phones?</summary>
+          <p>You must log in with your mobile number using an OTP — no password to remember. Only <strong>one device can be logged in at a time with one number</strong>: if you log in on a new phone, the previous device is signed out automatically. Your subscription is tied to your mobile number, not the handset, so switching phones is easy — just log in again with the same number and your ₹99 pass comes with you.</p>
+        </details>
+        <details>
+          <summary>What if I still get scammed?</summary>
+          <p>Report it in the app with what happened, who was involved, how much you lost, and proof — a photo, screenshot or bill. Our team verifies the report (phoning you if details are thin), and once it’s verified, <strong>Mithraww pays you up to 5% back, maximum ₹200 per verified report</strong>. For example: lose ₹500 and get up to ₹25 back, lose ₹2,000 and get up to ₹100, and lose ₹10,000 and get the ₹200 maximum. The terms are simple: verified reports with proof only, up to 5% of the proven loss (maximum ₹200 per verified report), paid after verification. Your report also feeds the zone’s <a href="#/risk-scores">risk score</a>, so it protects the next traveller.</p>
         </details>
         <details>
           <summary>Why does it need my location in the background?</summary>
@@ -1162,7 +1218,7 @@ footer{background:#03181e;color:#a9c2c8;padding:48px 0 calc(44px + max(env(safe-
         <svg width="30" height="34" viewBox="0 0 34 38" aria-hidden="true"><path d="M17 1 31 6v12c0 9.5-6 15.5-14 19C9 33.5 3 27.5 3 18V6Z" fill="#ffb020"/><path d="M10 25V13l7 7 7-7v12" fill="none" stroke="#052730" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
         Mithraww
       </a>
-      <p>Your friend against tourist scams in India. Made for all of India — now operating in Goa &amp; Pondicherry, expanding across India soon. ₹99 for 15 days.</p>
+      <p>Your friend against tourist scams in India. Made for all of India — now operating in Goa &amp; Pondicherry, expanding across India soon. ₹99 for 15 days, with up to 5% back on a verified scam, maximum ₹200 per verified report. Mobile OTP login, one device at a time per number.</p>
     </div>
     <div class="foot-cols">
       <div>
